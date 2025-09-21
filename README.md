@@ -7,9 +7,10 @@ A comprehensive AI-powered legal analysis application specifically designed for 
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red)
 ![LangChain](https://img.shields.io/badge/LangChain-0.1+-orange)
 
-## 🌟 Features
+## 🌟 Features and Demo
 
-- **🤖 AI-Powered Analysis**: Uses Google Gemini AI for comprehensive legal analysis
+- **🤖 AI-Powered Analysis**: Uses Google Gemini AI for comprehensive legal analysis                            <img width="1918" height="848" alt="image" src="https://github.com/user-attachments/assets/edf4baaa-1d9f-42d6-9aec-a01297621cde" />
+
 - **🇵🇰 Pakistani Law Database**: Extensive database of Pakistani laws and regulations
 - **🌐 Bilingual Support**: Full English and Urdu interface
 - **📋 Action Plans**: Step-by-step legal guidance and procedures
